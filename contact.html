@@ -92,19 +92,21 @@
     </div>
 
     <!-- Right: Form -->
-    <div class="contact-form">
+    <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact"/>
+      <p style="display:none;"><label>Leave this empty: <input name="bot-field"/></label></p>
       <h4>Send us a message ✦</h4>
       <div class="form-row">
         <label>Your Name</label>
-        <input type="text" placeholder="Jane Smith" autocomplete="name"/>
+        <input type="text" name="name" placeholder="Jane Smith" autocomplete="name" required/>
       </div>
       <div class="form-row">
         <label>Email Address</label>
-        <input type="email" placeholder="jane@example.com" autocomplete="email"/>
+        <input type="email" name="email" placeholder="jane@example.com" autocomplete="email" required/>
       </div>
       <div class="form-row">
         <label>I'm interested in…</label>
-        <select>
+        <select name="interest">
           <option value="">— Please select —</option>
           <option>A specific upcoming event</option>
           <option>General information about She Goes Outside</option>
@@ -116,13 +118,13 @@
       </div>
       <div class="form-row">
         <label>Your Message</label>
-        <textarea placeholder="Tell us what's on your mind! ✨"></textarea>
+        <textarea name="message" placeholder="Tell us what's on your mind! ✨" required></textarea>
       </div>
-      <button class="btn btn-primary form-submit">✦ Send Message</button>
+      <button type="submit" class="btn btn-primary form-submit">✦ Send Message</button>
       <p style="font-size:12px;color:var(--muted);margin-top:16px;text-align:center;">
         By sending a message you agree to our privacy policy. We never share your details.
       </p>
-    </div>
+    </form>
 
   </div><!-- /contact-wrap -->
 

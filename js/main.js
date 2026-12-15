@@ -75,19 +75,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  /* ─── CONTACT FORM ─── */
-  const contactSubmit = document.querySelector('.form-submit');
-  if (contactSubmit) {
-    contactSubmit.addEventListener('click', function (e) {
-      e.preventDefault();
-      contactSubmit.textContent = '✓ Message Sent!';
-      contactSubmit.style.background = '#2A7264';
-      setTimeout(function () {
-        contactSubmit.textContent = '✦ Send Message';
-        contactSubmit.style.background = '#E07B3F';
-      }, 3000);
-    });
-  }
 });
 
 /* ─── CALENDAR ENGINE ─── */
